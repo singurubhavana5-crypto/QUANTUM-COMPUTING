@@ -1,1 +1,15 @@
+Day 11 Max cut problem using QAOA:
 
+Today, I explored the practical implementation of the Quantum Approximate Optimization Algorithm (QAOA) using a Logistics Optimization Problem.
+The implementation involved the following steps:
+🔹 Defined a logistics problem with four locations (A, B, C, D).
+🔹 Created a graph and a 4×4 weight matrix.
+🔹 Generated binary assignments and a cut matrix.
+🔹 Formulated the Cost Hamiltonian and Mixer Hamiltonian.
+🔹 Selected QAOA parameters (γ = 0.2, β = 0.3) with p = 1.
+🔹 Applied quantum gates and measured the qubits.
+🔹 Generated candidate bitstrings and performed classical optimization.
+🔹 Updated Gamma and Beta parameters to improve the expected cut value.
+🔹 Identified the best solution: 0101 with a cut value of 13.
+💡 Key Learning:
+Max-Cut helps divide locations based on their weighted interactions. However, finding the shortest delivery route requires a different optimization formulation, such as the Travelling Salesperson Problem (TSP).
